@@ -1,9 +1,39 @@
-# Fightborne 0.9.2.1 — mobile web preview
+<div align="center">
+  <img src="icon-192.png" alt="Fightborne logo" width="120">
 
-Upload index.html, sw.js, web-app.js, manifest.webmanifest and both PNG icons to the root of a public GitHub repository. In Settings > Pages choose Deploy from a branch, main, / (root). The .nojekyll file is optional but included. Open the published HTTPS URL. On iPhone use Safari > Share > Add to Home Screen; Android Chrome offers Install when eligible. Visit online first to cache the app. Offline support is for gameplay only, not cloud sync.
+# FIGHTBORNE
+### Foundations of Greatness
 
-Export your existing career as JSON and import it at the new URL. Browser storage is origin-specific and not a backup. Never publish your career JSON. Export periodically. Safari and installed web apps may have separate storage; import in the app you intend to use.
+**Build your fighter. Forge your legacy.**
 
-For future builds use a development branch and only copy tested files to main. Change the CACHE version in sw.js on every release. The waiting worker activates only when the player accepts the update or old tabs close. No cloud backend or authentication is configured.
+A free browser-based MMA career RPG and management simulator.
 
-Local testing: run `python -m http.server 8000` in this directory, then open http://localhost:8000. Do not use file:// for PWA testing.
+[Play Fightborne](https://fightborne.github.io/Fightborne/) · [Report an issue](https://github.com/Fightborne/Fightborne/issues)
+
+**Development status: Alpha · v0.9.2.1.5**
+</div>
+
+## Your career, your legacy
+
+Create a fighter and work your way from the amateur circuit toward championship glory. Develop your fighting style, manage your training and recovery, and compete in an evolving MMA universe.
+
+## Features
+
+- Tactical fight simulation with live commentary and corner decisions
+- Fighter attributes, talents, abilities and specialized training
+- Gyms, coaches, equipment and sponsorships
+- Promotions, contracts, rankings and championships
+- Persistent AI fighters, rivalries and career progression
+- Mobile and desktop browser support
+
+## Play and save
+
+No account is required to play. Careers are saved locally in your browser or installed web app. Export your career regularly through Settings, especially before changing devices or clearing browser storage. Cloud sync and multiplayer are not currently supported.
+
+To install on a compatible phone, use your browser's Add to Home Screen or Install option.
+
+## Help improve Fightborne
+
+Fightborne is in active alpha development. Bugs, balance changes and interface improvements are expected. Use **Settings → Report an issue** or visit the [issue tracker](https://github.com/Fightborne/Fightborne/issues). GitHub reports are public and require a GitHub account. Please avoid including personal information or full save files.
+
+Thanks for playing and helping shape Fightborne.
