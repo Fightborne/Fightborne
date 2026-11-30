@@ -1,4 +1,4 @@
-const CACHE='fightborne-web-0.9.2.1';
+const CACHE='fightborne-web-0.9.2.1.2';
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./web-app.js'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(x=>new Request(x,{cache:'reload'}))))));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('fightborne-web-')&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));
