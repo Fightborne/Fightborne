@@ -10,7 +10,7 @@ A free browser-based MMA career RPG and management simulator.
 
 [Play Fightborne](https://fightborne.github.io/Fightborne/) · [Report an issue](https://github.com/Fightborne/Fightborne/issues)
 
-**Development status: Alpha · v0.9.2.1.5**
+**Development status: Alpha · v0.9.2.1.6.2**
 </div>
 
 ## Your career, your legacy
@@ -34,6 +34,6 @@ To install on a compatible phone, use your browser's Add to Home Screen or Insta
 
 ## Help improve Fightborne
 
-Fightborne is in active alpha development. Bugs, balance changes and interface improvements are expected. Use **Settings → Report an issue** or visit the [issue tracker](https://github.com/Fightborne/Fightborne/issues). GitHub reports are public and require a GitHub account. Please avoid including personal information or full save files.
+Fightborne is in active alpha development. Bugs, balance changes and interface improvements are expected. Use **Settings → Report a Bug** or visit the [issue tracker](https://github.com/Fightborne/Fightborne/issues). Direct in-game reports are public on GitHub and do not require an account. The GitHub fallback requires an account. Please avoid including personal information or full save files.
 
 Thanks for playing and helping shape Fightborne.
