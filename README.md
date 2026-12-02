@@ -10,7 +10,7 @@ A free browser-based MMA career RPG and management simulator.
 
 [Play Fightborne](https://fightborne.github.io/Fightborne/) · [Report an issue](https://github.com/Fightborne/Fightborne/issues)
 
-**Development status: Alpha · v0.9.2.1.6.4**
+**Development status: Alpha · v0.9.2.1.7**
 </div>
 
 ## Your career, your legacy
@@ -39,5 +39,8 @@ Fightborne is in active alpha development. Bugs, balance changes and interface i
 Thanks for playing and helping shape Fightborne.
 
 
-### 0.9.2.1.6.4
+### 0.9.2.1.7
 Revised NPC roster ratings, autonomous seeded weekly development using the player growth curve and AP costs, responsive allocation layout. Existing booked opponents and player attributes are preserved. Older NPCs above the revised generation range are rescaled once when unbooked; identities and records remain intact. Combat balance now includes defensive escapes, contested transitions, ground strike accuracy, action-specific stamina costs, and more comparable AI takedown tendencies. Natural development affinities and rare breakthroughs apply to player and NPC training. This is an alpha balance update; feedback is welcome.
+
+## 0.9.2.1.7 — Clarity & Career Guidance
+Development-first advisor, weekly deferral, upcoming actions, searchable handbook, training investment visibility and clearer descriptions. Existing combat and training formulas unchanged.
